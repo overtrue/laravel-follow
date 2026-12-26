@@ -13,7 +13,8 @@
     "laravel/framework": "^13.0"
   },
   "conflict": {
-    "guzzlehttp/guzzle": ">=7.0.0 <7.19.1 || >=8.0.0 <8.8.1"
+    "guzzlehttp/guzzle": ">=7.0.0 <7.19.1 || >=8.0.0 <8.8.1",
+    "laravel/framework": ">=13.0.0 <13.46.0"
   },
   "autoload": {
     "psr-4": {
